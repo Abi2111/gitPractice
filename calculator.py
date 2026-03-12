@@ -1,5 +1,8 @@
 def add():
-    print("addition is selected")
+    print("addition is selected") #v1
 
 def subtract():
-    print("subtraction is selected")
+    print("subtraction is selected") #v2
+
+def multiply():
+    print("multiplication is selected") #v3
