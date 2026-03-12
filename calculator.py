@@ -6,3 +6,6 @@ def subtract():
 
 def multiply():
     print("multiplication is selected") #v3
+
+def divide():
+    print("division is selected") #v4
